@@ -1,0 +1,40 @@
+## Visual Studio & .NET build outputs
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+ARM/
+ARM64/
+bld/
+[Ll]og/
+[Ll]ogs/
+
+## Visual Studio user/cache files
+.vs/
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.cache
+*.tmp
+*.pidb
+*.svclog
+*.scc
+
+## NuGet packages
+packages/
+*.nupkg
+*.snupkg
+
+## OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+## Local test / runtime artifacts
+*.log
+config.json
